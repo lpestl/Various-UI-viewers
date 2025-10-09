@@ -1,0 +1,10 @@
+# IDEs generated files and dirs
+.vscode
+.ignore
+*.sln
+*.code-workspace
+
+# Engine generated files and dirs
+Binaries/
+Intermediate/
+Saved

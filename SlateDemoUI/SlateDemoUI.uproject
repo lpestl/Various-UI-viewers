@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{0C3B99C2-4E6A-AB2A-E2A4-2284D922A8A2}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "EmptyProject",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

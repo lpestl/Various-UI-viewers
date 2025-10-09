@@ -5,7 +5,7 @@
 	"Description": "",
 	"Modules": [
 		{
-			"Name": "EmptyProject",
+			"Name": "SlateDemoUIModule",
 			"Type": "Runtime",
 			"LoadingPhase": "Default"
 		}

@@ -1,5 +1,8 @@
 # IDEs generated files and dirs
+.idea
+.vs
 .vscode
+.vsconfig
 .ignore
 *.sln
 *.code-workspace
